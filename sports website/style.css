@@ -1,0 +1,310 @@
+/* Reset */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background: #D3DAD9;
+color: #DFD0B8;
+}
+
+/* Navbar */
+
+header {
+background: #715A5A;
+padding: 15px 40px;
+}
+
+header nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+header nav h1 {
+color: white;
+}
+
+header nav ul {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+
+header nav ul li a {
+color: white;
+text-decoration: none;
+font-weight: bold;
+transition: 0.3s;
+}
+
+header nav ul li a:hover {
+color: #ffd700;
+}
+
+.banner {
+position: relative;
+text-align: center;
+color: white;
+}
+
+.banner img {
+width: 100%;
+height: 80vh;
+object-fit: cover; 
+filter: brightness(60%); 
+}
+
+.bannertext {
+position: absolute;
+top: 50%; 
+left: 50%;
+transform: translate(-50%, -50%);
+}
+
+.bannertext h1 {
+font-size: 3.5em;
+margin: 0;
+font-weight: bold;
+}
+
+.bannertext p {
+font-size: 1.2em;
+color:#B87C4C;
+}
+
+.bannertext .tagline {
+font-size: 1.3em;
+margin-top: 10px;
+color: #E8C999; 
+}
+
+/* Section */
+
+section {
+padding: 50px 80px;
+}
+
+section h2 {
+text-align: center;
+margin-bottom: 30px;
+font-size: 2rem;
+color: #0d6efd;
+}
+
+
+/* Footer */
+
+footer {
+background: #715A5A;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 40px;
+}
+
+/*Dropdown*/
+
+.menu {
+list-style: none;
+margin: 0;
+padding: 0;
+display: flex;
+}
+
+.menu > li {
+position: relative;
+margin: 0 15px;
+}
+
+.menu > li > a {
+text-decoration: none;
+color: #DFD0B8;
+font-weight: bold;
+padding: 8px 12px;
+display: block;
+}
+
+.menu > li > a:hover {
+color: #A8BBA3; 
+}
+
+/* Dropdown submenu styling */
+
+.submenu {
+list-style: none;
+padding: 0;
+margin: 0;
+background: #948979;
+position: absolute;
+top: 100%;
+left: 0;
+min-width: 220px;
+display: none;
+border: 1px solid #ddd;
+z-index: 999;
+}
+
+.submenu li {
+position: relative;
+}
+
+.submenu li a {
+padding: 10px;
+text-decoration: none;
+display: block;
+color: #333;
+}
+
+.submenu li a:hover {
+background: #A8BBA3;
+color: #000;
+}
+
+/* Show submenu on hover */
+
+.dropdown:hover > .submenu {
+display: block;
+}
+
+/* Sub-submenu styling */
+
+.submenu .submenu {
+top: 0;
+left: 100%;
+border-left: 1px solid #ddd;
+}
+
+
+
+/*Connect form*/
+
+.contact-info, .contact-form {
+margin: 20px;
+padding: 20px;
+background: #ffffff;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+display: flex;
+flex-direction: column;
+}
+
+.contact-info h2{
+color: #393E46;
+margin-bottom: 10px;
+}
+
+.contact-info p{
+color: #393E46;
+margin-bottom: 10px;
+}
+
+.contact-form h2 {
+color: #393E46;
+margin-bottom: 10px;
+}
+
+.contact-form form {
+display: flex;
+flex-direction: column;
+}
+
+.contact-form label {
+margin-top: 10px;
+color: #511D43;
+font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+margin-top: 5px;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+
+.contact-form button {
+margin-top: 15px;
+padding: 10px;
+background: #B87C4C;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+.contact-form button:hover {
+background: #A8BBA3;
+}
+
+
+/* Home*/
+
+.featuredsports {
+text-align: center;
+color: white;
+padding: 40px;
+background: #000;
+}
+
+.featuredsports h2 {
+font-size: 28px;
+font-weight: bold;
+margin-bottom: 10px;
+color:#C1856D;
+}
+
+.featuredsports p {
+font-size: 16px;
+margin-bottom: 30px;
+}
+
+.sportsgrid {
+display: flex;
+grid-template-columns: repeat(5, 1fr);
+gap: 5px;
+justify-items: center;
+}
+
+.sportcard {
+background: #000;
+border-radius: 8px;
+overflow: hidden;
+text-align: center;
+}
+
+.sportcard img {
+width: 350px;
+height: 350px;
+}
+
+.sportcard h3 {
+color: #C1856D;
+margin: 10px ;
+}
+
+
+/*about us*/
+
+.about
+{
+width:1200px;
+margin:20px;
+color:#343131;
+padding:40px;
+}
+
+.about h2
+{
+color:#973131;
+margin-bottom:20px;
+}
+
+.about p
+{
+color:#1F1717;
+}
+

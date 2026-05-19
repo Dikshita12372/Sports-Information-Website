@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chess</title>
+  <link rel="stylesheet" href="style2.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5e1c8;
+    }
+    header {
+      background-color: #6d4c4c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .main-image {
+      display: block;
+      margin: 20px auto;
+      max-width: 600px;
+      width: 90%;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    section {
+      margin: 20px;
+      padding: 15px;
+      background-color: #f5e1c8;
+      border: 1px solid #ccc;
+    }
+    h2 {
+      margin-top: 0;
+      border-bottom: 2px solid #444;
+      padding-bottom: 5px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 15px;
+      margin: 20px;
+    }
+    footer {
+      background-color: #6d4c4c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+    footer a {
+      color: #ffdd57;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chess</h1>
+  </header>
+
+  <main>
+    <img src="chess.jpg" alt="Chess Board" class="main-image">
+
+    <section>
+      <h2>Basic Rules</h2>
+      <ul>
+        <li>Chess is played between two players on an 8x8 square board with 64 squares.</li>
+        <li>Each player controls 16 pieces: King, Queen, 2 Rooks, 2 Bishops, 2 Knights, and 8 Pawns.</li>
+        <li>The objective is to checkmate the opponent’s King.</li>
+        <li>White always moves first; players alternate turns.</li>
+        <li>Special moves include Castling, En Passant, and Pawn Promotion.</li>
+      </ul>
+    </section>
+
+    <div class="grid">
+      <section>
+        <h2>Famous Players</h2>
+        <ul>
+          <li>Magnus Carlsen (Norway)</li>
+          <li>Viswanathan Anand (India)</li>
+          <li>Garry Kasparov (Russia)</li>
+          <li>Bobby Fischer (USA)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Popular Tournaments</h2>
+        <ul>
+          <li>World Chess Championship</li>
+          <li>Chess Olympiad</li>
+          <li>Tata Steel Chess Tournament</li>
+          <li>FIDE Grand Prix</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Pieces & Movements</h2>
+        <ul>
+          <li><b>King:</b> Moves one square in any direction.</li>
+          <li><b>Queen:</b> Moves any number of squares in all directions.</li>
+          <li><b>Rook:</b> Moves horizontally or vertically.</li>
+          <li><b>Bishop:</b> Moves diagonally.</li>
+          <li><b>Knight:</b> Moves in an “L” shape.</li>
+          <li><b>Pawn:</b> Moves forward one square (two on its first move), captures diagonally.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Terminology</h2>
+        <ul>
+          <li><b>Check:</b> Threat to the King.</li>
+          <li><b>Checkmate:</b> King is in check and cannot escape.</li>
+          <li><b>Stalemate:</b> Player has no legal move, game ends in a draw.</li>
+          <li><b>Opening:</b> First few moves of the game.</li>
+          <li><b>Endgame:</b> Stage with fewer pieces on the board.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Records & Achievements</h2>
+        <ul>
+          <li>Magnus Carlsen – Longest reign as World Champion in modern era.</li>
+          <li>Viswanathan Anand – First Indian World Chess Champion.</li>
+          <li>Garry Kasparov – Dominated world chess from 1985–2000.</li>
+          <li>Bobby Fischer – Youngest ever World Champion at the time (1972).</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <a href="boardgames.html">⬅ Back to Board Games</a>
+  </footer>
+</body>
+</html>
